@@ -21,7 +21,7 @@ const districts = ['Saddar Town', 'Clifton', 'Gulshan-e-Iqbal', 'Korangi', 'Mali
 const trustBadges = [
   { icon: '🛡️', title: 'Your Data is Safe', description: 'End-to-end encrypted' },
   { icon: '🪪', title: 'CNIC Recommended', description: 'Verified identity' },
-  { icon: '👥', title: 'Trusted by Thousands', description: '50,000+ happy users' },
+  { icon: '🫂', title: 'Yours Trusted', description: 'Building Trust' }
 ]
 
 const features = [
@@ -111,11 +111,10 @@ export default function OnboardingScreen({ onContinue }: OnboardingScreenProps) 
         <button
           onClick={detectLocation}
           disabled={state.isDetecting || state.locationDetected}
-          className={`w-full flex items-center justify-center gap-2 py-3.5 rounded-full font-semibold text-sm transition-all ${
-            state.locationDetected
+          className={`w-full flex items-center justify-center gap-2 py-3.5 rounded-full font-semibold text-sm transition-all ${state.locationDetected
               ? 'bg-green-50 text-green-700 border-2 border-green-200'
               : 'bg-blue-600 text-white hover:bg-blue-700 active:scale-95 shadow-md shadow-blue-200'
-          } disabled:opacity-60 disabled:cursor-not-allowed`}
+            } disabled:opacity-60 disabled:cursor-not-allowed`}
         >
           {state.isDetecting ? (
             <><span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" /> Detecting...</>
@@ -163,9 +162,8 @@ export default function OnboardingScreen({ onContinue }: OnboardingScreenProps) 
               <button
                 key={lang}
                 onClick={() => setState(s => ({ ...s, language: lang }))}
-                className={`flex items-center justify-center gap-2 py-2.5 rounded-xl border-2 text-sm font-medium transition-all ${
-                  state.language === lang ? 'border-blue-600 bg-blue-50 text-blue-700' : 'border-slate-200 text-slate-600 hover:border-blue-300'
-                }`}
+                className={`flex items-center justify-center gap-2 py-2.5 rounded-xl border-2 text-sm font-medium transition-all ${state.language === lang ? 'border-blue-600 bg-blue-50 text-blue-700' : 'border-slate-200 text-slate-600 hover:border-blue-300'
+                  }`}
               >
                 {lang === 'ur' ? <><span>🌐</span> اردو / Urdu</> : <><span className="font-bold">A</span> English</>}
                 {state.language === lang && <span className="text-blue-600">✓</span>}

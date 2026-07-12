@@ -5,14 +5,14 @@ interface TeamsScreenProps {
 }
 
 const supervisor = {
-  name: 'Farrukh Shahid',
-  role: 'Project Supervisor',
-  department: 'Faculty Advisor',
+  name: 'Dr. Muhammad Farrukh Shahid',
+  role: 'AI Consultant & Project Technical Advisor',
+  department: 'Project Supervisor',
   photo: '/team/farrukh.png',
   badge: '🎓',
   gradient: 'from-amber-500 to-orange-600',
   ring: 'ring-amber-400',
-  tagline: 'Guiding the future of smart water systems',
+  tagline: 'AI Consultant driving smart water innovation',
 }
 
 const members = [
@@ -161,7 +161,7 @@ export default function TeamsScreen({ onBack }: TeamsScreenProps) {
             <span className="text-slate-400 text-xs">· FYP Project 2025-26</span>
           </div>
           <p className="text-slate-400 text-[11px] text-center">
-            Built with ❤️ at Karachi, Pakistan · AI-Enabled Sensor Based Water Quality System
+            - AI-Enabled Sensor Based Water Quality System
           </p>
         </div>
       </div>

@@ -10,6 +10,7 @@ import AdminDashboardScreen from './screens/AdminDashboardScreen'
 import WaterWalletScreen from './screens/WaterWalletScreen'
 import MyImpactScreen from './screens/MyImpactScreen'
 import VendorListWithAlertScreen from './screens/VendorListWithAlertScreen'
+import TeamsScreen from './screens/TeamsScreen'
 
 const queryClient = new QueryClient()
 
@@ -24,6 +25,7 @@ type Screen =
   | 'wallet'
   | 'impact'
   | 'vendors'
+  | 'teams'
 
 const navItems: { id: Screen; label: string; emoji: string }[] = [
   { id: 'onboarding', label: 'Onboarding', emoji: '👋' },
@@ -36,6 +38,7 @@ const navItems: { id: Screen; label: string; emoji: string }[] = [
   { id: 'admin-dashboard', label: 'Admin', emoji: '🔐' },
   { id: 'wallet', label: 'Wallet', emoji: '💳' },
   { id: 'impact', label: 'Eco Impact', emoji: '🌿' },
+  { id: 'teams', label: 'Our Team', emoji: '👥' },
 ]
 
 export default function App() {
@@ -56,6 +59,7 @@ export default function App() {
       case 'wallet': return <WaterWalletScreen onNavigate={navigate} />
       case 'impact': return <MyImpactScreen onBack={() => navigate('home')} />
       case 'vendors': return <VendorListWithAlertScreen onNavigate={navigate} />
+      case 'teams': return <TeamsScreen onBack={() => navigate('home')} />
       default: return <OnboardingScreen onContinue={() => navigate('home')} />
     }
   }

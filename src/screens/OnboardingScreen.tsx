@@ -25,7 +25,7 @@ const trustBadges = [
 ]
 
 const features = [
-  { icon: '📡', label: 'IoT Verified Quality' },
+  { icon: '🤖', label: 'AI-Enabled Sensor Quality' },
   { icon: '🚚', label: 'Live Delivery Tracking' },
   { icon: '💳', label: 'Secure & Flexible Payments' },
 ]
@@ -75,7 +75,16 @@ export default function OnboardingScreen({ onContinue }: OnboardingScreenProps) 
           </div>
           <p className="text-blue-200 text-xs font-medium mb-2 tracking-widest uppercase">The Smart Water Supply & Quality Ecosystem</p>
           <h1 className="text-white text-2xl font-bold leading-tight mb-2">Safe Water.<br />Smart Choice.</h1>
-          <p className="text-blue-100 text-sm leading-relaxed mb-5">Real-time water quality monitoring and seamless delivery for every household in Karachi.</p>
+          <p className="text-blue-100 text-sm leading-relaxed mb-4">Real-time water quality monitoring and seamless delivery for every household in Karachi.</p>
+          {/* AI Badge */}
+          <div className="flex items-center gap-2 bg-gradient-to-r from-violet-600/80 to-fuchsia-600/80 backdrop-blur border border-violet-400/40 rounded-2xl px-3 py-2 mb-4 w-full">
+            <div className="w-8 h-8 rounded-xl bg-white/20 flex items-center justify-center text-base flex-shrink-0">🧠</div>
+            <div>
+              <p className="text-white text-[11px] font-bold leading-tight">Powered by Artificial Intelligence</p>
+              <p className="text-violet-200 text-[10px] leading-tight">AI sensors analyze water quality in real-time — detecting TDS, pH, turbidity & contaminants instantly</p>
+            </div>
+            <span className="ml-auto flex-shrink-0 bg-white/20 text-white text-[9px] font-bold px-1.5 py-0.5 rounded-full">AI</span>
+          </div>
           {/* Feature row */}
           <div className="grid grid-cols-3 gap-2">
             {features.map((f) => (

@@ -1,0 +1,11 @@
+{
+  "title": "AquaLink — Smart Water Delivery",
+  "description": "Real-time water quality monitoring and seamless delivery for every household in Karachi.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": true
+  }
+}
